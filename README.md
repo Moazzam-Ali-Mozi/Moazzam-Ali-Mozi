@@ -39,6 +39,7 @@ My main areas are **n8n automation, AI assistants, API and webhook integration, 
 | **Automated Data Processing & Reporting** | `n8n` · `Google Sheets` | Automating data organization and report generation. |
 | **API Error Handling & Retry Demo** | `n8n` · `REST API` | Demonstrates retries for temporary API failures and a separate path for failed requests. |
 | **Local AI Experiments** | `Ollama` · `Small language models` | Exploring how local AI tools can run on resource-limited hardware. |
+| [**NWC: n8n Workflow Checker**](https://github.com/Moazzam-Ali-Mozi/NWC-n8n-workflow-checker) | `JavaScript` · `n8n JSON` | Privacy-first browser checker for broken connections, disconnected nodes, retry gaps, and possible exposed secrets. |
 
 [View project screenshots and walkthrough videos on LinkedIn →](https://www.linkedin.com/in/moazzamalimozi/details/projects/)
 
