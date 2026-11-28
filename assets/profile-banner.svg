@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Moazzam Ali — AI Automation Engineer</title>
+<desc id="desc">n8n workflows, AI agents, Microsoft 365, APIs and local AI</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset=".55" stop-color="#111d38"/><stop offset="1" stop-color="#173c53"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#52e0c4"/><stop offset="1" stop-color="#68a9ff"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#aac6e8" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/><rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".7">
+<path d="M760 55h80v50h70m-150 40h130v-35h110m-155 70h90v50h110"/>
+<path d="M835 55v-25m105 75v30m85 0v-30m-155 100v-25"/>
+</g>
+<g fill="#66ddc8"><circle cx="760" cy="55" r="5"/><circle cx="910" cy="105" r="5"/><circle cx="1000" cy="140" r="5"/><circle cx="1095" cy="230" r="5"/><circle cx="840" cy="190" r="5"/></g>
+<rect x="62" y="55" width="7" height="180" rx="3.5" fill="url(#accent)"/>
+<text x="95" y="124" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">AI AUTOMATION ENGINEER</text>
+<text x="98" y="171" fill="#b7c7da" font-family="Arial, Helvetica, sans-serif" font-size="23">n8n · AI Agents · Microsoft 365 · APIs · Local AI</text>
+<text x="98" y="225" fill="#65dfc9" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">BUILDING PRACTICAL WORKFLOWS AND USEFUL AI TOOLS</text>
+</svg>
