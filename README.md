@@ -106,6 +106,7 @@ flowchart LR
 
 ## 🎓 Certifications & Learning
 
+- [High-Level Admin Certificate](https://my-certificates.com/certificates/6b017fc78be6bde0cdfc9584)
 - n8n Professional Certificate and QS101 learning paths
 - Make Foundation and Make Basics
 - Cisco AI learning badges and Introduction to Cybersecurity
